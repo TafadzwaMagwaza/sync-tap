@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en-ZA">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Synq Tech NFC Business Cards & Digital Profiles | South Africa & Zimbabwe</title>
+    <meta name="description" content="Synq Tech helps professionals and businesses in South Africa and Zimbabwe share their details with one tap. NFC business cards, wristbands, and Link-in-bio profiles for modern networking." />
+    <meta name="author" content="Synq Tech" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <meta name="theme-color" content="#0f172a" />
+
+    <meta name="keywords" content="NFC business cards South Africa, NFC business cards Zimbabwe, digital business card, smart business card, NFC card Johannesburg, Harare NFC, contactless networking, vCard, digital profile, link in bio South Africa, linktree alternative Africa, NFC wristbands, tap to share contact, smart marketing, digital identity Africa, Synq Tech" />
+
+    <link rel="canonical" href="https://synqtech-tap-demo.netlify.app/" />
+    <link rel="alternate" href="https://synqtech-tap-demo.netlify.app/" hreflang="x-default" />
+    <link rel="alternate" href="https://synqtech-tap-demo.netlify.app/" hreflang="en-ZA" />
+    <link rel="alternate" href="https://synqtech-tap-demo.netlify.app/" hreflang="en-ZW" />
+    <meta http-equiv="content-language" content="en-ZA" />
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Synq Tech — NFC Business Cards & Digital Profiles | South Africa & Zimbabwe" />
+    <meta property="og:site_name" content="Synq Tech" />
+    <meta property="og:description" content="Share your details with one tap. NFC business cards, wristbands, and link-in-bio profiles built for Africa." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://synqtech-tap-demo.netlify.app/" />
+    <meta property="og:locale" content="en_ZA" />
+    <meta property="og:locale:alternate" content="en_ZW" />
+    <meta property="og:image" content="https://synqtech-tap-demo.netlify.app/assets/og/synqtech-og.png" />
+    <meta property="og:image:alt" content="Synq Tech — NFC Business Cards & Digital Identity in South Africa and Zimbabwe" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+
+    <!-- Twitter Cards -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Synq Tech — NFC Business Cards & Digital Profiles | South Africa & Zimbabwe" />
+    <meta name="twitter:description" content="Tap to share your details. NFC cards & link-in-bio pages for the African market." />
+    <meta name="twitter:image" content="https://synqtech-tap-demo.netlify.app/assets/og/synqtech-og.png" />
+
+    <!-- Favicons -->
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/synqtech-favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/synqtech-favicon-16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/synqtech-apple-touch-icon.png" />
+    <meta name="msapplication-TileColor" content="#0f172a" />
+    <link rel="manifest" href="/site.webmanifest" />
+
+    <!-- ✅ CRITICAL CSS: Inlined to prevent render blocking -->
+    <style>
+      /* Base Reset & Typography */
+      *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+      html{-webkit-text-size-adjust:100%;text-size-adjust:100%;line-height:1.5;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+      body{font-family:system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;background:#0f172a;color:#f8fafc;min-height:100vh;overflow-x:hidden}
+      #root{min-height:100vh;display:flex;flex-direction:column}
+      img,picture,video,canvas,svg{display:block;max-width:100%}
+
+      /* Loading Skeleton Styles */
+      .app-loader{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:100vh;background:linear-gradient(135deg,#0f172a 0%,#1e293b 100%);padding:1.5rem;gap:1.5rem}
+      
+      /* Logo Placeholder */
+      .loader-logo{width:80px;height:80px;background:linear-gradient(135deg,#3b82f6 0%,#8b5cf6 100%);border-radius:1rem;display:flex;align-items:center;justify-content:center;animation:pulse 2s ease-in-out infinite;box-shadow:0 0 40px rgba(59,130,246,0.3)}
+      .loader-logo svg{width:48px;height:48px;color:#fff}
+      
+      /* Spinner */
+      .loader-spinner{width:48px;height:48px;border:3px solid #334155;border-top-color:#3b82f6;border-radius:50%;animation:spin .8s linear infinite}
+      
+      /* Loading Text */
+      .loader-text{font-size:1.125rem;font-weight:500;color:#94a3b8;text-align:center;animation:fadeInOut 2s ease-in-out infinite}
+      .loader-subtext{font-size:0.875rem;color:#64748b;margin-top:0.25rem}
+      
+      /* Progress Bar */
+      .loader-progress{width:200px;height:4px;background:#1e293b;border-radius:2px;overflow:hidden;margin-top:0.5rem}
+      .loader-progress-bar{height:100%;width:30%;background:linear-gradient(90deg,#3b82f6,#8b5cf6);border-radius:2px;animation:progress 1.5s ease-in-out infinite}
+      
+      /* Animations */
+      @keyframes spin{to{transform:rotate(360deg)}}
+      @keyframes pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.05);opacity:0.9}}
+      @keyframes fadeInOut{0%,100%{opacity:0.7}50%{opacity:1}}
+      @keyframes progress{0%{width:0;margin-left:0}50%{width:70%;margin-left:15%}100%{width:0;margin-left:100%}}
+      
+      /* Skeleton shimmer effect for content placeholders */
+      .skeleton{background:linear-gradient(90deg,#1e293b 25%,#334155 50%,#1e293b 75%);background-size:200% 100%;animation:shimmer 1.5s infinite}
+      @keyframes shimmer{0%{background-position:200% 0}100%{background-position:-200% 0}}
+    </style>
+
+    <!-- JSON-LD: Organization -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Synq Tech",
+        "url": "https://synqtech-tap-demo.netlify.app",
+        "logo": "https://synqtech-tap-demo.netlify.app/assets/brand/synqtech-logo.png",
+        "sameAs": [],
+        "areaServed": [
+          {"@type": "Country", "name": "South Africa"},
+          {"@type": "Country", "name": "Zimbabwe"}
+        ],
+        "contactPoint": [{
+          "@type": "ContactPoint",
+          "contactType": "customer support",
+          "email": "info@synqtech.africa",
+          "availableLanguage": ["en"],
+          "areaServed": ["ZA", "ZW"]
+        }]
+      }
+    </script>
+
+    <!-- JSON-LD: WebSite -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "url": "https://synqtech-tap-demo.netlify.app",
+        "name": "Synq Tech",
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": "https://synqtech-tap-demo.netlify.app/?s={search_term_string}",
+          "query-input": "required name=search_term_string"
+        }
+      }
+    </script>
+
+    <!-- JSON-LD: Service -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "serviceType": "NFC Business Cards & Digital Identity",
+        "provider": {
+          "@type": "Organization",
+          "name": "Synq Tech",
+          "url": "https://synqtech-tap-demo.netlify.app"
+        },
+        "areaServed": ["ZA", "ZW", "Africa"],
+        "description": "Smart NFC business cards, wristbands, and digital profiles that let you share your details instantly with a tap."
+      }
+    </script>
+  </head>
+
+  <body>
+    <!-- ✅ LOADING SKELETON: Shown until React hydrates -->
+    <div id="root">
+      <div class="app-loader" aria-label="Loading Synq Tech" role="status">
+        <!-- Logo with NFC icon -->
+        <div class="loader-logo">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 8.32a7.43 7.43 0 0 1 0 7.36"/>
+            <path d="M9.46 6.21a11.76 11.76 0 0 1 0 11.58"/>
+            <path d="M12.91 4.1a15.91 15.91 0 0 1 .01 15.8"/>
+            <path d="M16.37 2a20.16 20.16 0 0 1 0 20"/>
+          </svg>
+        </div>
+        
+        <!-- Spinner -->
+        <div class="loader-spinner" aria-hidden="true"></div>
+        
+        <!-- Loading Text -->
+        <div>
+          <p class="loader-text">Loading Synq Tech</p>
+          <p class="loader-subtext">Preparing your experience...</p>
+        </div>
+        
+        <!-- Progress Bar -->
+        <div class="loader-progress" aria-hidden="true">
+          <div class="loader-progress-bar"></div>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.tsx"></script>
+
+    <!-- Fallback for no-JS -->
+    <noscript>
+      <style>.app-loader{display:none!important}</style>
+      <div style="padding:2rem;text-align:center;background:#0f172a;color:#f8fafc;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center">
+        <h1 style="font-size:1.5rem;margin-bottom:1rem">Synq Tech</h1>
+        <p style="color:#94a3b8;max-width:400px">
+          NFC business cards and digital profiles for South Africa and Zimbabwe.
+          One-tap sharing and contactless networking tools for modern businesses.
+        </p>
+        <p style="color:#64748b;margin-top:1rem;font-size:0.875rem">
+          Please enable JavaScript to use this application.
+        </p>
+      </div>
+    </noscript>
+  </body>
+</html>

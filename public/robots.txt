@@ -1,0 +1,27 @@
+# https://www.robotstxt.org/robotstxt.html
+User-agent: *
+Allow: /
+
+# SEO Optimization for Synq Tech - NFC Business Cards
+# Targeting: South Africa, Zimbabwe, Southern Africa
+
+# Sitemap
+Sitemap: https://synqtech-tap-demo.netlify.app/sitemap.xml
+
+# Allow crawling of profile pages for SEO
+Allow: /profile/
+Allow: /features/
+Allow: /pricing/
+
+# Disallow admin and API routes
+Disallow: /api/
+Disallow: /admin/
+Disallow: /dashboard/
+
+# Crawl delay for better server performance
+Crawl-delay: 1
+
+# NFC Business Cards & Digital Profile Keywords
+# South Africa: Johannesburg, Cape Town, Durban, Pretoria
+# Zimbabwe: Harare, Bulawayo, Mutare, Gweru
+# Services: NFC business cards, digital profiles, smart cards, contactless networking

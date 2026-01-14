@@ -1,0 +1,68 @@
+###########################################
+# Netlify Configuration File
+# Project: vite_react_shadcn_ts
+###########################################
+
+[build]
+  command = "npm run build"
+  publish = "dist"
+  functions = "netlify/functions"
+
+[build.environment]
+  NODE_VERSION = "20.18.0"
+
+###########################################
+# Functions Configuration
+###########################################
+[functions]
+  node_bundler = "esbuild"
+  external_node_modules = ["@supabase/supabase-js"]
+
+###########################################
+# SPA Redirect (Fix Vite 404)
+###########################################
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+###########################################
+# Local Dev (netlify dev)
+###########################################
+[dev]
+  command = "npm run dev"
+  targetPort = 5173          # Vite default port
+  port = 8888
+  framework = "#custom"
+
+###########################################
+# Global Security Headers
+###########################################
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "DENY"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=()"
+    Cache-Control = "public, max-age=0, must-revalidate"
+
+###########################################
+# CDN Caching for Vite Hashed Assets
+# (JS, CSS, images inside /assets/*)
+###########################################
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+###########################################
+# API CORS (Your NFC Endpoint)
+###########################################
+[[headers]]
+  for = "/api/nfc/tap/*"
+  [headers.values]
+    Access-Control-Allow-Origin = "*"
+    Access-Control-Allow-Methods = "GET, OPTIONS"
+    Access-Control-Allow-Headers = "Content-Type, Authorization"
+
